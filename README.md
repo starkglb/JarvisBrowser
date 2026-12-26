@@ -64,12 +64,3 @@
 | `F12` / `Ctrl + Shift + I` | Jarvis DevTools |
 
 ---
-
-## Kaynaktan Derleme
-
-**Gereksinimler:** Windows 10/11 (64-bit), [.NET 10 SDK](https://dotnet.microsoft.com/)
-
-```powershell
-git clone https://github.com/KULLANICI_ADIN/JarvisBrowser.git
-cd JarvisBrowser
-dotnet build JarvisBrowser\JarvisBrowser.csproj -c Release
