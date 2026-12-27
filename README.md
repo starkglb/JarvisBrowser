@@ -3,7 +3,7 @@
 ![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat-square&logo=dotnet)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)
 ![Engine](https://img.shields.io/badge/Engine-Chromium%20WebView2-E63946?style=flat-square)
-![Version](https://img.shields.io/badge/Release-v2.0.0-E63946?style=flat-square)
+![Version](https://img.shields.io/badge/Release-v2.0.1-E63946?style=flat-square)
 
 **JarvisBrowser**, Windows için **.NET 10**, **C# WinForms** ve **Chromium (WebView2)** altyapısıyla geliştirilmiş; **düşük RAM tüketimi**, **yüksek hız**, **gizlilik** ve **tamamen özgün modern arayüz** odaklı yeni nesil bir web tarayıcısıdır.
 
